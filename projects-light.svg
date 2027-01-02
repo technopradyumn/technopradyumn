@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="t">
+  <title id="t">Pradyumn.dev Selected Work — 7 Shipped Portfolio Projects (Light)</title>
+  <rect width="1200" height="540" rx="22" fill="#f1f3f2" stroke="#111312" stroke-opacity="0.1" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="36" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#111312">Selected work <tspan font-family="ui-monospace, monospace" font-size="13" fill="#157a52"> · 07 SHIPPED PROJECTS</tspan></text>
+  <text x="36" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#3c403e">Synced from pradyumn.dev · exact display order &amp; project themes</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(36 96)">
+    <rect width="360" height="196" rx="16" fill="#ffffff" stroke="#22a06b" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="20" y="18" width="14" height="14" rx="4" fill="#22a06b"/>
+    <text x="42" y="30" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#157a52">01 · MAIN PROJECT · PLAY STORE</text>
+    <text x="20" y="68" font-family="Georgia, serif" font-size="28" fill="#111312">Bloomi</text>
+    <text x="20" y="96" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">All-in-one health &amp; wellness Flutter app with</text>
+    <text x="20" y="116" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">guided workouts, voice cues, food &amp; water</text>
+    <text x="20" y="136" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">tracker, Google Fit sync &amp; body metrics.</text>
+    <g font-family="ui-monospace, monospace" font-size="11" fill="#0f5132">
+      <rect x="20" y="156" width="66" height="24" rx="12" fill="#dff7e6"/><text x="53" y="172" text-anchor="middle">Flutter</text>
+      <rect x="94" y="156" width="76" height="24" rx="12" fill="#dff7e6"/><text x="132" y="172" text-anchor="middle">Google Fit</text>
+      <rect x="178" y="156" width="78" height="24" rx="12" fill="#dff7e6"/><text x="217" y="172" text-anchor="middle">Play Store</text>
+    </g>
+    <text x="340" y="172" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#157a52">2026</text>
+  </g>
+
+  <g transform="translate(420 96)">
+    <rect width="360" height="196" rx="16" fill="#ffffff" stroke="#4a94ff" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="20" y="18" width="14" height="14" rx="4" fill="#4a94ff"/>
+    <text x="42" y="30" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#1d4ed8">02 · BACKEND · STREAMING API</text>
+    <text x="20" y="68" font-family="Georgia, serif" font-size="28" fill="#111312">Lume</text>
+    <text x="20" y="96" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">Production Node.js video streaming backend</text>
+    <text x="20" y="116" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">with JWT auth, Cloudinary media storage,</text>
+    <text x="20" y="136" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">watch history &amp; Mongoose aggregations.</text>
+    <g font-family="ui-monospace, monospace" font-size="11" fill="#1e40af">
+      <rect x="20" y="156" width="66" height="24" rx="12" fill="#e0ecff"/><text x="53" y="172" text-anchor="middle">Node.js</text>
+      <rect x="94" y="156" width="70" height="24" rx="12" fill="#e0ecff"/><text x="129" y="172" text-anchor="middle">MongoDB</text>
+      <rect x="172" y="156" width="48" height="24" rx="12" fill="#e0ecff"/><text x="196" y="172" text-anchor="middle">JWT</text>
+    </g>
+    <text x="340" y="172" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#1d4ed8">2026</text>
+  </g>
+
+  <g transform="translate(804 96)">
+    <rect width="360" height="196" rx="16" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="20" y="18" width="14" height="14" rx="4" fill="#6366f1"/>
+    <text x="42" y="30" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#4338ca">03 · AI / SAAS · ATS SCORER</text>
+    <text x="20" y="68" font-family="Georgia, serif" font-size="28" fill="#111312">Resume IQ</text>
+    <text x="20" y="96" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">AI-powered resume analyzer scoring ATS</text>
+    <text x="20" y="116" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">compatibility, matching JDs, and flagging</text>
+    <text x="20" y="136" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#3c403e">skill gaps across 100+ beta resumes.</text>
+    <g font-family="ui-monospace, monospace" font-size="11" fill="#3730a3">
+      <rect x="20" y="156" width="66" height="24" rx="12" fill="#e0e7ff"/><text x="53" y="172" text-anchor="middle">FastAPI</text>
+      <rect x="94" y="156" width="52" height="24" rx="12" fill="#e0e7ff"/><text x="120" y="172" text-anchor="middle">LLMs</text>
+      <rect x="154" y="156" width="58" height="24" rx="12" fill="#e0e7ff"/><text x="183" y="172" text-anchor="middle">Docker</text>
+    </g>
+    <text x="340" y="172" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#4338ca">2026</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(36 314)">
+    <rect width="264" height="192" rx="16" fill="#ffffff" stroke="#d9a100" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="18" y="18" width="12" height="12" rx="3" fill="#f5c826"/>
+    <text x="38" y="29" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#92400e">04 · PLAY STORE APP</text>
+    <text x="18" y="64" font-family="Georgia, serif" font-size="25" fill="#111312">CopyClip</text>
+    <text x="18" y="92" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">7-feature offline-first</text>
+    <text x="18" y="111" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">productivity suite with</text>
+    <text x="18" y="130" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">250+ Play downloads.</text>
+    <g font-family="ui-monospace, monospace" font-size="10.5" fill="#78350f">
+      <rect x="18" y="152" width="58" height="23" rx="11.5" fill="#fef3c7"/><text x="47" y="167" text-anchor="middle">Flutter</text>
+      <rect x="82" y="152" width="46" height="23" rx="11.5" fill="#fef3c7"/><text x="105" y="167" text-anchor="middle">Hive</text>
+    </g>
+    <text x="246" y="167" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#92400e">2025</text>
+  </g>
+
+  <g transform="translate(324 314)">
+    <rect width="264" height="192" rx="16" fill="#ffffff" stroke="#d97706" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="18" y="18" width="12" height="12" rx="3" fill="#d97706"/>
+    <text x="38" y="29" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#b45309">05 · CLIENT · 3D STORE</text>
+    <text x="18" y="64" font-family="Georgia, serif" font-size="23" fill="#111312">KalaFrame Studio</text>
+    <text x="18" y="92" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">Real-time 3D personalised</text>
+    <text x="18" y="111" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">photo frames &amp; gifts with</text>
+    <text x="18" y="130" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">Three.js &amp; Rust WASM.</text>
+    <g font-family="ui-monospace, monospace" font-size="10.5" fill="#92400e">
+      <rect x="18" y="152" width="60" height="23" rx="11.5" fill="#ffedd5"/><text x="48" y="167" text-anchor="middle">Next.js</text>
+      <rect x="84" y="152" width="68" height="23" rx="11.5" fill="#ffedd5"/><text x="118" y="167" text-anchor="middle">Three.js</text>
+      <rect x="158" y="152" width="46" height="23" rx="11.5" fill="#ffedd5"/><text x="181" y="167" text-anchor="middle">Rust</text>
+    </g>
+    <text x="246" y="167" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#b45309">2026</text>
+  </g>
+
+  <g transform="translate(612 314)">
+    <rect width="264" height="192" rx="16" fill="#ffffff" stroke="#ea580c" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="18" y="18" width="12" height="12" rx="3" fill="#ea580c"/>
+    <text x="38" y="29" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#c2410c">06 · CLIENT · 3D WEBGL</text>
+    <text x="18" y="64" font-family="Georgia, serif" font-size="22" fill="#111312">Adisaki Roadlines</text>
+    <text x="18" y="92" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">Interactive 3D 18-tyre</text>
+    <text x="18" y="111" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">dumper &amp; bulk haulage</text>
+    <text x="18" y="130" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">site (EN / Hinglish / HI).</text>
+    <g font-family="ui-monospace, monospace" font-size="10.5" fill="#9a3412">
+      <rect x="18" y="152" width="60" height="23" rx="11.5" fill="#ffedd5"/><text x="48" y="167" text-anchor="middle">Next.js</text>
+      <rect x="84" y="152" width="58" height="23" rx="11.5" fill="#ffedd5"/><text x="113" y="167" text-anchor="middle">WebGL</text>
+      <rect x="148" y="152" width="52" height="23" rx="11.5" fill="#ffedd5"/><text x="174" y="167" text-anchor="middle">i18n</text>
+    </g>
+    <text x="246" y="167" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#c2410c">2026</text>
+  </g>
+
+  <g transform="translate(900 314)">
+    <rect width="264" height="192" rx="16" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="18" y="18" width="12" height="12" rx="3" fill="#8b5cf6"/>
+    <text x="38" y="29" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#6d28d9">07 · WEB APP · 50+ TOOLS</text>
+    <text x="18" y="64" font-family="Georgia, serif" font-size="25" fill="#111312">SnapyFile</text>
+    <text x="18" y="92" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">100% private client-side</text>
+    <text x="18" y="111" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">file suite running purely</text>
+    <text x="18" y="130" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#3c403e">in browser RAM (WASM).</text>
+    <g font-family="ui-monospace, monospace" font-size="10.5" fill="#5b21b6">
+      <rect x="18" y="152" width="44" height="23" rx="11.5" fill="#ede9fe"/><text x="40" y="167" text-anchor="middle">TS</text>
+      <rect x="68" y="152" width="54" height="23" rx="11.5" fill="#ede9fe"/><text x="95" y="167" text-anchor="middle">WASM</text>
+      <rect x="128" y="152" width="60" height="23" rx="11.5" fill="#ede9fe"/><text x="158" y="167" text-anchor="middle">Canvas</text>
+    </g>
+    <text x="246" y="167" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#6d28d9">2026</text>
+  </g>
+</svg>

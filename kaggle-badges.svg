@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="195" viewBox="0 0 1000 195" role="img" aria-labelledby="t"><title id="t">Public Kaggle badges earned by Pradyumn Prajapati</title><rect width="1000" height="195" rx="20" fill="#0f172a"/><g font-family="Segoe UI,Arial"><text x="38" y="45" font-size="23" font-weight="700" fill="#f8fafc">Kaggle badge collection</text><text x="38" y="68" font-size="13" fill="#94a3b8">Public badges on @pradyumnprajapati</text><g font-size="13" font-weight="700"><rect x="38" y="94" width="194" height="33" rx="16" fill="#083344"/><text x="135" y="116" text-anchor="middle" fill="#a5f3fc">1 Year on Kaggle</text><rect x="245" y="94" width="140" height="33" rx="16" fill="#083344"/><text x="315" y="116" text-anchor="middle" fill="#a5f3fc">Python Coder</text><rect x="398" y="94" width="224" height="33" rx="16" fill="#083344"/><text x="510" y="116" text-anchor="middle" fill="#a5f3fc">Community Member</text><rect x="635" y="94" width="120" height="33" rx="16" fill="#083344"/><text x="695" y="116" text-anchor="middle" fill="#a5f3fc">Vampire</text><rect x="768" y="94" width="113" height="33" rx="16" fill="#083344"/><text x="824" y="116" text-anchor="middle" fill="#a5f3fc">Learner</text><rect x="230" y="141" width="311" height="33" rx="16" fill="#21134a"/><text x="385" y="163" text-anchor="middle" fill="#ddd6fe">5-Day AI Agents Intensive</text><rect x="554" y="141" width="216" height="33" rx="16" fill="#21134a"/><text x="662" y="163" text-anchor="middle" fill="#ddd6fe">7 Day Login Streak</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t">
+  <title id="t">Public Kaggle badges earned by Pradyumn Prajapati</title>
+  <rect width="1200" height="190" rx="22" fill="#07120e" stroke="#3ed39a" stroke-opacity="0.22" stroke-width="1.2"/>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <text x="36" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#f1f3f2">Kaggle badges <tspan font-family="ui-monospace, monospace" font-size="12.5" fill="#8fb3a1"> · @pradyumnprajapati</tspan></text>
+    <g font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">
+      <rect x="36" y="78" width="212" height="36" rx="18" fill="#0f281d" stroke="#3ed39a" stroke-opacity="0.35"/>
+      <text x="142" y="101" text-anchor="middle" fill="#c9f2d6">1 Year on Kaggle</text>
+
+      <rect x="262" y="78" width="168" height="36" rx="18" fill="#0f281d" stroke="#3ed39a" stroke-opacity="0.35"/>
+      <text x="346" y="101" text-anchor="middle" fill="#c9f2d6">Python Coder</text>
+
+      <rect x="444" y="78" width="234" height="36" rx="18" fill="#0f281d" stroke="#3ed39a" stroke-opacity="0.35"/>
+      <text x="561" y="101" text-anchor="middle" fill="#c9f2d6">Community Member</text>
+
+      <rect x="692" y="78" width="144" height="36" rx="18" fill="#0f281d" stroke="#3ed39a" stroke-opacity="0.35"/>
+      <text x="764" y="101" text-anchor="middle" fill="#c9f2d6">Vampire</text>
+
+      <rect x="850" y="78" width="144" height="36" rx="18" fill="#0f281d" stroke="#3ed39a" stroke-opacity="0.35"/>
+      <text x="922" y="101" text-anchor="middle" fill="#c9f2d6">Learner</text>
+
+      <rect x="262" y="128" width="320" height="36" rx="18" fill="#132c21" stroke="#8ff0a8" stroke-opacity="0.4"/>
+      <text x="422" y="151" text-anchor="middle" fill="#8ff0a8">5-Day AI Agents Intensive</text>
+
+      <rect x="596" y="128" width="240" height="36" rx="18" fill="#132c21" stroke="#8ff0a8" stroke-opacity="0.4"/>
+      <text x="716" y="151" text-anchor="middle" fill="#8ff0a8">7 Day Login Streak</text>
+    </g>
+  </g>
+</svg>

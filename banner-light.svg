@@ -1,1 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-labelledby="title"><title id="title">Pradyumn Prajapati - MERN and AI Full-Stack Engineer</title><defs><linearGradient id="n" x2="1"><stop stop-color="#be185d"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#0891b2"/></linearGradient><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#4c1d95" stroke-opacity=".07"/></pattern></defs><rect width="1280" height="500" rx="22" fill="#fbfaff"/><rect width="1280" height="500" rx="22" fill="url(#g)"/><circle cx="1080" cy="100" r="170" fill="#d8b4fe" opacity=".28"/><circle cx="150" cy="440" r="130" fill="#a5f3fc" opacity=".28"/><g font-family="monospace"><text x="78" y="83" font-size="19" fill="#0e7490">technopradyumn@github:~$ cat README.md</text><text x="76" y="173" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="800" fill="url(#n)">Pradyumn Prajapati</text><text x="80" y="220" font-size="21" fill="#581c87">MERN + AI Full-Stack Engineer</text><text x="80" y="254" font-size="18" fill="#475569">MERN Development | AI Integrations | Flutter</text><rect x="78" y="288" width="540" height="74" rx="12" fill="#fff" stroke="#a855f7"/><text x="101" y="319" font-size="15" fill="#701a75">&gt; Building MERN products with practical AI features.</text><text x="101" y="345" font-size="14" fill="#475569">Delhi NCR | Open to meaningful engineering challenges</text><g font-size="14"><rect x="80" y="394" width="93" height="31" rx="15" fill="#ede9fe"/><text x="99" y="415" fill="#5b21b6">MERN</text><rect x="184" y="394" width="93" height="31" rx="15" fill="#ede9fe"/><text x="205" y="415" fill="#5b21b6">AI/LLM</text><rect x="288" y="394" width="88" height="31" rx="15" fill="#ede9fe"/><text x="302" y="415" fill="#5b21b6">Flutter</text><rect x="387" y="394" width="100" height="31" rx="15" fill="#ede9fe"/><text x="410" y="415" fill="#5b21b6">JWT</text></g></g><g transform="translate(830 106)" font-family="monospace"><rect width="350" height="267" rx="16" fill="#fff" stroke="#0891b2"/><circle cx="25" cy="25" r="6" fill="#fb7185"/><circle cx="47" cy="25" r="6" fill="#fbbf24"/><circle cx="69" cy="25" r="6" fill="#4ade80"/><text x="25" y="77" fill="#6d28d9" font-size="16">const buildDreams = () =&gt; {</text><text x="45" y="112" fill="#0e7490" font-size="16">learn();</text><text x="45" y="147" fill="#be185d" font-size="16">ship();</text><text x="45" y="182" fill="#a16207" font-size="16">improve();</text><text x="25" y="217" fill="#6d28d9" font-size="16">};</text><text x="25" y="250" fill="#15803d" font-size="13">// always in progress</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-labelledby="title desc">
+  <title id="title">Pradyumn Prajapati - Software Engineer, Full-Stack &amp; Flutter Developer</title>
+  <desc id="desc">Pradyumn.dev portfolio-inspired light paper and mint hero banner.</desc>
+  <defs>
+    <radialGradient id="lblob1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9f2d6" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#dff7e6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f1f3f2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lblob2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8ff0a8" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#c9f2d6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f1f3f2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lcard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#f7fbf8" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Exact pradyumn.dev background #f1f3f2 -->
+  <rect width="1280" height="500" rx="24" fill="#f1f3f2"/>
+
+  <!-- Soft mint blobs matching .bg__blob -->
+  <circle cx="1090" cy="110" r="300" fill="url(#lblob1)">
+    <animate attributeName="r" values="275;315;275" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="150" cy="430" r="280" fill="url(#lblob2)">
+    <animate attributeName="r" values="255;295;255" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Exact 8-column architectural grid matching .bg__lines -->
+  <g stroke="#111312" stroke-opacity="0.07" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="500"/>
+    <line x1="205" y1="0" x2="205" y2="500"/>
+    <line x1="350" y1="0" x2="350" y2="500"/>
+    <line x1="495" y1="0" x2="495" y2="500"/>
+    <line x1="640" y1="0" x2="640" y2="500"/>
+    <line x1="785" y1="0" x2="785" y2="500"/>
+    <line x1="930" y1="0" x2="930" y2="500"/>
+    <line x1="1075" y1="0" x2="1075" y2="500"/>
+    <line x1="1220" y1="0" x2="1220" y2="500"/>
+  </g>
+
+  <!-- Twinkling 4-point sparkles matching .sparkle -->
+  <g fill="#111312">
+    <path d="M748 76 L751 85 L760 88 L751 91 L748 100 L745 91 L736 88 L745 85 Z" opacity="0.8">
+      <animate attributeName="opacity" values="0.85;0.3;0.85" dur="3.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1206 392 L1208 398 L1214 400 L1208 402 L1206 408 L1204 402 L1198 400 L1204 398 Z" opacity="0.65">
+      <animate attributeName="opacity" values="0.25;0.85;0.25" dur="4.1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M68 446 L70 451 L75 453 L70 455 L68 460 L66 455 L61 453 L66 451 Z" opacity="0.5">
+      <animate attributeName="opacity" values="0.4;0.85;0.4" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Live Play Store eyebrow pill -->
+  <g transform="translate(80 56)">
+    <rect width="342" height="32" rx="16" fill="#dff7e6" stroke="#23b97f" stroke-opacity="0.5"/>
+    <circle cx="18" cy="16" r="4.5" fill="#157a52">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#111312">★ Bloomi &amp; CopyClip Live on Play Store</text>
+  </g>
+
+  <text x="442" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#3c403e">pradyumn.dev · v2027</text>
+
+  <!-- Editorial headline -->
+  <text x="78" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="400" letter-spacing="-1.5" fill="#111312">Pradyumn Prajapati</text>
+
+  <text x="80" y="214" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#157a52">Software Engineer · Full-Stack &amp; Flutter Developer</text>
+  <text x="80" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" fill="#3c403e">TypeScript · Next.js · Bun · Flutter · Three.js / WebGL · Rust · AI</text>
+
+  <!-- Glass bio block -->
+  <rect x="78" y="280" width="600" height="82" rx="16" fill="url(#lcard)" stroke="#111312" stroke-opacity="0.1"/>
+  <text x="102" y="313" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="15" fill="#111312">Building full-stack web platforms, 3D WebGL experiences, and</text>
+  <text x="102" y="338" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="15" fill="#3c403e">shipped Flutter mobile apps — currently building at <tspan fill="#157a52" font-weight="700">AiToXr</tspan>.</text>
+
+  <!-- Stack pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">
+    <rect x="78" y="388" width="110" height="32" rx="16" fill="#dff7e6" stroke="#23b97f" stroke-opacity="0.4"/>
+    <text x="133" y="409" text-anchor="middle" fill="#111312">TypeScript</text>
+
+    <rect x="198" y="388" width="94" height="32" rx="16" fill="#dff7e6" stroke="#23b97f" stroke-opacity="0.4"/>
+    <text x="245" y="409" text-anchor="middle" fill="#111312">Next.js</text>
+
+    <rect x="302" y="388" width="88" height="32" rx="16" fill="#dff7e6" stroke="#23b97f" stroke-opacity="0.4"/>
+    <text x="346" y="409" text-anchor="middle" fill="#111312">Flutter</text>
+
+    <rect x="400" y="388" width="98" height="32" rx="16" fill="#dff7e6" stroke="#23b97f" stroke-opacity="0.4"/>
+    <text x="449" y="409" text-anchor="middle" fill="#111312">Three.js</text>
+
+    <rect x="508" y="388" width="76" height="32" rx="16" fill="#dff7e6" stroke="#23b97f" stroke-opacity="0.4"/>
+    <text x="546" y="409" text-anchor="middle" fill="#111312">Rust</text>
+
+    <rect x="594" y="388" width="84" height="32" rx="16" fill="#dff7e6" stroke="#23b97f" stroke-opacity="0.4"/>
+    <text x="636" y="409" text-anchor="middle" fill="#111312">AI/LLM</text>
+  </g>
+
+  <!-- Right glass portfolio card -->
+  <g transform="translate(760 88)">
+    <rect width="440" height="332" rx="20" fill="url(#lcard)" stroke="#111312" stroke-opacity="0.12" stroke-width="1.2"/>
+    <rect x="0" y="0" width="440" height="44" rx="20" fill="#e6f5ec" fill-opacity="0.85"/>
+    <rect x="0" y="24" width="440" height="20" fill="#e6f5ec" fill-opacity="0.85"/>
+    <circle cx="24" cy="22" r="5.5" fill="#ff5f57"/>
+    <circle cx="42" cy="22" r="5.5" fill="#febc2e"/>
+    <circle cx="60" cy="22" r="5.5" fill="#23b97f"/>
+    <text x="84" y="26.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#3c403e">site-data.ts — pradyumn.dev</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+      <text x="26" y="80" fill="#3c403e"><tspan fill="#157a52" font-weight="600">export const</tspan> <tspan fill="#111312" font-weight="600">engineer</tspan> = {</text>
+      <text x="46" y="110" fill="#111312">role: <tspan fill="#157a52">"Full-Stack &amp; Flutter"</tspan>,</text>
+      <text x="46" y="140" fill="#111312">at: <tspan fill="#157a52">"AiToXr (Remote)"</tspan>,</text>
+      <text x="46" y="170" fill="#111312">location: <tspan fill="#157a52">"Uttar Pradesh, India"</tspan>,</text>
+      <text x="46" y="200" fill="#111312">liveApps: [<tspan fill="#157a52">"Bloomi"</tspan>, <tspan fill="#b45309">"CopyClip"</tspan>],</text>
+      <text x="46" y="230" fill="#111312">stack: [<tspan fill="#157a52">"TS"</tspan>, <tspan fill="#157a52">"Next"</tspan>, <tspan fill="#157a52">"Dart"</tspan>, <tspan fill="#157a52">"Rust"</tspan>],</text>
+      <text x="46" y="260" fill="#111312">projects: <tspan fill="#157a52" font-weight="700">7</tspan> <tspan fill="#6c7571">// shipped &amp; live</tspan></text>
+      <text x="26" y="290" fill="#3c403e">};</text>
+    </g>
+
+    <line x1="26" y1="305" x2="414" y2="305" stroke="#111312" stroke-opacity="0.08"/>
+    <text x="26" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#3c403e">↗ pradyumn-one.vercel.app</text>
+    <text x="414" y="322" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#157a52" font-weight="600">● available</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1278.5" height="498.5" rx="23.25" fill="none" stroke="#111312" stroke-opacity="0.1" stroke-width="1.5"/>
+</svg>

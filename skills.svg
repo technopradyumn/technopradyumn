@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="t"><title id="t">Technical skill architecture</title><rect width="1000" height="310" rx="20" fill="#0f172a"/><g font-family="Segoe UI,Arial"><text x="38" y="48" font-size="24" font-weight="700" fill="#f8fafc">Technical skill architecture</text><text x="38" y="73" font-size="13" fill="#94a3b8">A product-first stack with AI embedded where it creates value.</text><g transform="translate(38 101)"><rect width="218" height="165" rx="15" fill="#21134a"/><text x="20" y="34" font-size="17" font-weight="700" fill="#e9d5ff">MERN PRODUCT STACK</text><text x="20" y="66" font-size="13" fill="#c4b5fd">MongoDB  |  Express</text><text x="20" y="91" font-size="13" fill="#c4b5fd">React  |  Node.js  |  Vite</text><text x="20" y="116" font-size="13" fill="#c4b5fd">Supabase  |  JWT  |  Multer</text><text x="20" y="145" font-size="12" fill="#a78bfa">PRIMARY SPECIALIZATION</text></g><g transform="translate(273 101)"><rect width="218" height="165" rx="15" fill="#0c3141"/><text x="20" y="34" font-size="17" font-weight="700" fill="#cffafe">AI INTEGRATIONS</text><text x="20" y="66" font-size="13" fill="#a5f3fc">OpenAI API  |  Gemini</text><text x="20" y="91" font-size="13" fill="#a5f3fc">RAG  |  Embeddings</text><text x="20" y="116" font-size="13" fill="#a5f3fc">LangChain  |  LangGraph</text><text x="20" y="145" font-size="12" fill="#67e8f9">APPLIED AI FEATURES</text></g><g transform="translate(508 101)"><rect width="218" height="165" rx="15" fill="#402039"/><text x="20" y="34" font-size="17" font-weight="700" fill="#fce7f3">MOBILE DELIVERY</text><text x="20" y="66" font-size="13" fill="#f9a8d4">Flutter  |  Dart</text><text x="20" y="91" font-size="13" fill="#f9a8d4">Hive  |  Firebase</text><text x="20" y="116" font-size="13" fill="#f9a8d4">Clean Architecture</text><text x="20" y="145" font-size="12" fill="#f472b6">PUBLISHED AND SHIPPED</text></g><g transform="translate(743 101)"><rect width="218" height="165" rx="15" fill="#35300f"/><text x="20" y="34" font-size="17" font-weight="700" fill="#fef9c3">BACKEND + DATA</text><text x="20" y="66" font-size="13" fill="#fde68a">Python  |  FastAPI</text><text x="20" y="91" font-size="13" fill="#fde68a">PostgreSQL  |  Redis</text><text x="20" y="116" font-size="13" fill="#fde68a">Docker  |  Qdrant</text><text x="20" y="145" font-size="12" fill="#facc15">SUPPORTING DEPTH</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="t">
+  <title id="t">Technical skill architecture</title>
+  <rect width="1200" height="310" rx="22" fill="#07120e" stroke="#3ed39a" stroke-opacity="0.22" stroke-width="1.2"/>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <text x="36" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#f1f3f2">Technical stack <tspan font-family="ui-monospace, monospace" font-size="13" fill="#3ed39a"> · ARCHITECTURE</tspan></text>
+    <text x="36" y="72" font-family="ui-monospace, monospace" font-size="12.5" fill="#8fb3a1">Production-tested tools across web, mobile, 3D graphics, and applied AI.</text>
+
+    <g transform="translate(36 100)">
+      <rect width="264" height="172" rx="16" fill="#0b2017" stroke="#3ed39a" stroke-opacity="0.45"/>
+      <text x="20" y="34" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#8ff0a8">01 · FULL-STACK WEB</text>
+      <text x="20" y="66" font-size="13.5" fill="#dff7e6">TypeScript · JavaScript</text>
+      <text x="20" y="91" font-size="13.5" fill="#b8d5c7">Next.js · React · Node.js</text>
+      <text x="20" y="116" font-size="13.5" fill="#b8d5c7">Bun · Express · REST · WS</text>
+      <text x="20" y="149" font-family="ui-monospace, monospace" font-size="11" fill="#3ed39a">MONGODB · POSTGRES · SUPABASE</text>
+    </g>
+
+    <g transform="translate(324 100)">
+      <rect width="264" height="172" rx="16" fill="#091d14" stroke="#22a06b" stroke-opacity="0.55"/>
+      <text x="20" y="34" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#c3f2dc">02 · MOBILE DELIVERY</text>
+      <text x="20" y="66" font-size="13.5" fill="#dff7e6">Flutter · Dart · Android</text>
+      <text x="20" y="91" font-size="13.5" fill="#b8d5c7">Clean Architecture · Bloc</text>
+      <text x="20" y="116" font-size="13.5" fill="#b8d5c7">Hive · Firebase · Razorpay</text>
+      <text x="20" y="149" font-family="ui-monospace, monospace" font-size="11" fill="#22a06b">PLAY STORE PUBLISHED (x2)</text>
+    </g>
+
+    <g transform="translate(612 100)">
+      <rect width="264" height="172" rx="16" fill="#101812" stroke="#f5c826" stroke-opacity="0.45"/>
+      <text x="20" y="34" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#fbeaad">03 · 3D &amp; CREATIVE WEB</text>
+      <text x="20" y="66" font-size="13.5" fill="#f1f3f2">Three.js · WebGL · GLSL</text>
+      <text x="20" y="91" font-size="13.5" fill="#d8d6c4">GSAP · ScrollTrigger</text>
+      <text x="20" y="116" font-size="13.5" fill="#d8d6c4">Rust WebAssembly · Blender</text>
+      <text x="20" y="149" font-family="ui-monospace, monospace" font-size="11" fill="#f5c826">INTERACTIVE 3D EXPERIENCES</text>
+    </g>
+
+    <g transform="translate(900 100)">
+      <rect width="264" height="172" rx="16" fill="#0d1122" stroke="#6366f1" stroke-opacity="0.5"/>
+      <text x="20" y="34" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#c7d2fe">04 · AI &amp; BACKEND</text>
+      <text x="20" y="66" font-size="13.5" fill="#e5e9fa">LangGraph · LangChain · MCP</text>
+      <text x="20" y="91" font-size="13.5" fill="#bfc8e8">RAG · Qdrant · Embeddings</text>
+      <text x="20" y="116" font-size="13.5" fill="#bfc8e8">FastAPI · Docker · Redis</text>
+      <text x="20" y="149" font-family="ui-monospace, monospace" font-size="11" fill="#818cf8">CI/CD · GITHUB ACTIONS</text>
+    </g>
+  </g>
+</svg>
